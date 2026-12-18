@@ -1,0 +1,74 @@
+{
+ "note": "由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。",
+ "schema_version": 2,
+ "sha_semantics": "dst_sha256 = 子仓产物哈希（唯一权威，消费方按它复算）；src_sha256 = 主仓源文件当次内容哈希（仅 source/data/vendored）；sha256 为 dst_sha256 的兼容别名（旧消费方仍可读）。",
+ "repo": "labs-recommend",
+ "package": "labs_recommend",
+ "version": "1.54.0",
+ "source_commit": "26403b5f3e57172ad99125b43109e73fab1b7ef5",
+ "source_dirty": false,
+ "deps": [
+  "core",
+  "llm",
+  "rag",
+  "taxonomy"
+ ],
+ "actual_deps": [
+  "core",
+  "llm",
+  "rag",
+  "taxonomy"
+ ],
+ "allow_upward": [],
+ "patches": [],
+ "files": [
+  {
+   "dst": "src/labs_recommend/__init__.py",
+   "kind": "generated",
+   "dst_sha256": "95b5d2f16075558d2139016d4ef82522d5134c1fffb402057ca10d8bae16a1ad",
+   "sha256": "95b5d2f16075558d2139016d4ef82522d5134c1fffb402057ca10d8bae16a1ad"
+  },
+  {
+   "dst": "src/labs_recommend/__main__.py",
+   "kind": "generated",
+   "dst_sha256": "9f08d5a59310b748390b2aa17ee852ea018e872fbbd5821b8d3aeb087388d1c7",
+   "sha256": "9f08d5a59310b748390b2aa17ee852ea018e872fbbd5821b8d3aeb087388d1c7"
+  },
+  {
+   "dst": "src/labs_recommend/classics.py",
+   "kind": "source",
+   "src": "zjnote/recommend/classics.py",
+   "src_sha256": "69d32aa4e68ed299a0670e3f5dcb0f73cb6ac3aed88946be91be2abc526eb13c",
+   "dst_sha256": "300b282831f11ef113c72c68ac575bc1a3ebf34dea6018b77079ce2562f10b40",
+   "sha256": "300b282831f11ef113c72c68ac575bc1a3ebf34dea6018b77079ce2562f10b40",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_recommend/fetch.py",
+   "kind": "source",
+   "src": "zjnote/recommend/fetch.py",
+   "src_sha256": "4b8c94b0c00dacfc843ac39fa814ba9ced3cc3b13eedac9574216db977fd1bcf",
+   "dst_sha256": "9d5ae68901b7ffc8d27238e926b6c033731b4af821a545f42d50c2d5e5869754",
+   "sha256": "9d5ae68901b7ffc8d27238e926b6c033731b4af821a545f42d50c2d5e5869754",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_recommend/profile.py",
+   "kind": "source",
+   "src": "zjnote/recommend/profile.py",
+   "src_sha256": "0243d8331c0ded3a18ccadda0c35e020c0467dd04d3d8cb4fad17b0fe0e5b481",
+   "dst_sha256": "22e250f6bf245eccad8eecc5929b42832b357cdc4fe30c7fdbc1c1114023a992",
+   "sha256": "22e250f6bf245eccad8eecc5929b42832b357cdc4fe30c7fdbc1c1114023a992",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_recommend/rank.py",
+   "kind": "source",
+   "src": "zjnote/recommend/rank.py",
+   "src_sha256": "2e78043e2c3d571943af088fb3abe4ff4220f4a80c267886070717a2e90fc5cf",
+   "dst_sha256": "075a36cc54571d1dd7192ce63dad2638d0eba02afd0bafd04d5d64f38f02626e",
+   "sha256": "075a36cc54571d1dd7192ce63dad2638d0eba02afd0bafd04d5d64f38f02626e",
+   "rewritten": true
+  }
+ ]
+}
